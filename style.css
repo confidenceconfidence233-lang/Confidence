@@ -1,0 +1,184 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: plum;
+color: var(-text);
+padding: 20px;
+}
+
+/* HEADER */
+
+header {
+background-color: purple;
+color: white;
+padding: 35px;
+text-align: center;
+border-radius: 8px;
+margin-bottom: 20px;
+}
+
+header h1 {
+margin-bottom: 10px;
+}
+
+header p {
+margin-bottom: 15px;
+}
+
+.steps {
+display: flex;
+justify-content: center;
+gap: 25px;
+flex-wrap: wrap;
+}
+
+/* MAIN LAYOUT */
+
+main {
+display: grid;
+grid-template-columns: 1fr 1.5fr;
+gap: 20px;
+max-width: 1200px;
+margin: auto;
+}
+
+/* FORM PANEL */
+
+.form-panel {
+background-color: white;
+padding: 25px;
+border-radius: 10px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+color: purple;
+margin-bottom: 20px;
+}
+
+.form-panel label {
+display: block;
+margin-bottom: 7px;
+font-weight: bold;
+}
+
+input {
+width: 100%;
+padding: 12px;
+margin-bottom: 18px;
+border: 1px solid palevioletred;
+border-radius: 5px;
+font-size: 14px;
+}
+
+/* INVOICE SHEET */
+
+.invoice-sheet {
+background-color: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+max-width: 800px;
+width: 100%;
+}
+
+.invoice-sheet h2 {
+text-align: center;
+border-bottom: 2px solid ;
+padding-bottom: 15px;
+}
+
+.invoice-sheet p {
+margin-bottom: 12px;
+}
+
+/* TABLE */
+
+table {
+width: 100%;
+border-collapse: collapse;
+margin: 20px 0;
+}
+
+th {
+background-color: purple;
+color: white;
+padding: 12px 5px;
+}
+
+td {
+padding: 8px 5px;
+border-bottom: 1px solid white;
+}
+
+td input {
+margin: 0;
+min-width: 65px;
+}
+
+/* BUTTONS */
+
+button {
+background-color: purple;
+color: white;
+padding: 12px 18px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+margin: 5px 0;
+}
+
+button:hover {
+opacity: 0.85;
+}
+
+.removeItem {
+background-color: palevioletred;
+}
+
+/* TOTALS */
+
+.totals {
+text-align: right;
+margin-top: 25px;
+line-height: 2;
+}
+
+.totals h3 {
+color: purple;
+}
+
+/* FOOTER */
+
+footer {
+text-align: center;
+padding: 25px;
+margin-top: 25px;
+color: purple;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    .invoice-sheet {
+        padding: 15px;
+        overflow-x: auto;
+    }
+}

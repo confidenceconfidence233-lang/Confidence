@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice & Receipt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>Invoice & Receipt Generator</h1>
+
+        <p>Create professional invoices easily for your business.</p>
+
+        <div class="steps">
+            <div>1. Enter Details</div>
+            <div>2. Add Items</div>
+            <div>3. Generate Invoice</div>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- FORM PANEL -->
+        <section class="form-panel">
+
+            <h2>Business Details</h2>
+
+            <label>Business Name</label>
+            <input type="text" id="businessName" placeholder="Enter business name">
+
+            <label>Business Address</label>
+            <textarea id="businessAddress" placeholder="Enter business address"></textarea>
+
+            <h2>Customer Details</h2>
+
+            <label>Customer Name</label>
+            <input type="text" id="customerName" placeholder="Enter customer name">
+
+            <h2>Invoice Details</h2>
+
+            <label>Invoice Number</label>
+            <input type="text" id="invoiceNumber" placeholder="INV-001">
+
+            <label>Invoice Date</label>
+            <input type="date" id="invoiceDate">
+
+            <label>VAT Rate (%)</label>
+            <input type="number" id="vatRate" value="7.5" min="0">
+
+        </section>
+
+
+        <!-- INVOICE SHEET -->
+        <section class="invoice-sheet">
+
+            <h2>INVOICE</h2>
+
+            <div class="invoice-details">
+
+                <div>
+                    <h3 id="businessDisplay">Business Name</h3>
+                    <p id="addressDisplay">Business Address</p>
+                </div>
+
+                <div>
+                    <p>Invoice No: <span id="displayInvoiceNumber">---</span></p>
+                    <p>Date: <span id="displayDate">---</span></p>
+                </div>
+
+            </div>
+
+            <p>Bill To: <span id="displayCustomer">Customer Name</span></p>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Description</th>
+                        <th>Quantity</th>
+                        <th>Unit Price</th>
+                        <th>Amount</th>
+                        <th class="no-print">Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="itemTable">
+
+                    <tr>
+                        <td><input type="text" class="itemDescription" placeholder="Item name"></td>
+                        <td><input type="number" class="itemQuantity" value="1" min="1"></td>
+                        <td><input type="number" class="itemPrice" value="0" min="0"></td>
+                        <td class="lineTotal">0.00</td>
+                        <td class="no-print"><button class="removeItem">Remove</button></td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="text" class="itemDescription" placeholder="Item name"></td>
+                        <td><input type="number" class="itemQuantity" value="1" min="1"></td>
+                        <td><input type="number" class="itemPrice" value="0" min="0"></td>
+                        <td class="lineTotal">0.00</td>
+                        <td class="no-print"><button class="removeItem">Remove</button></td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="text" class="itemDescription" placeholder="Item name"></td>
+                        <td><input type="number" class="itemQuantity" value="1" min="1"></td>
+                        <td><input type="number" class="itemPrice" value="0" min="0"></td>
+                        <td class="lineTotal">0.00</td>
+                        <td class="no-print"><button class="removeItem">Remove</button></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <button type="button" id="addItem" class="no-print">+ Add Item</button>
+
+            <div class="totals">
+
+                <p>Subtotal: ₦<span id="subtotal">0.00</span></p>
+
+                <p>VAT: ₦<span id="vatAmount">0.00</span></p>
+
+                <h3>Grand Total: ₦<span id="grandTotal">0.00</span></h3>
+
+            </div>
+
+            <button type="button" id="printInvoice" class="no-print">
+                Print Invoice
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Invoice & Receipt Generator | Created for learning purposes</p>
+    </footer>
+
+    <script src="NN.JS"></script>
+
+</body>
+</html>
